@@ -8,7 +8,7 @@
 
 <br/>
 
-### Tech Stack
+## Tech Stack
 ![Tech Stack](https://skillicons.dev/icons?i=react,js,ts,nextjs,tailwind)
 
 </div>
