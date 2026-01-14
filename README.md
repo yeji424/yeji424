@@ -1,84 +1,14 @@
-<!--title-->
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=170&section=header&text=Yeji%20Kim&animation=fadeIn&fontSize=40&desc=Frontend-Developer&descSize=25&fontAlignY=27&descAlignY=50"
-    alt="waving"
-  />
-</div>
 
-<!--body-->
-<div align="left">
-  <h3>🛠️ Skills</h3>
+![header](https://capsule-render.vercel.app/api?type=waving&color=FADADD&height=170&section=header&text=Yeji%20Kim&animation=fadeIn&fontSize=40&desc=Frontend%20Developer&descSize=25&fontAlignY=27&descAlignY=55&fontColor=FFFFFF)
 
-  <h5>Languages</h5>
-  <div>
-    <img
-      src="https://img.shields.io/badge/react-20232a.svg?style=flat-square&logo=react&logoColor=61DAFB"
-    />&nbsp
-    <img
-      src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=flat-square&logo=javascript&logoColor=20232a"
-    />&nbsp
-    <img
-      src="https://img.shields.io/badge/typescript-3178C6.svg?&style=flat-square&logo=typescript&logoColor=white"
-    />&nbsp
-    <br />
-    <img
-      src="https://img.shields.io/badge/html5-E34F26.svg?style=flat-square&logo=html5&logoColor=white"
-    />&nbsp
-    <img
-      src="https://img.shields.io/badge/css3-1572B6.svg?style=flat-square&logo=css3&logoColor=white"
-    />&nbsp
-    <br />
-    <img
-      src="https://img.shields.io/badge/c-A8B9CC.svg?&style=flat-square&logo=c&logoColor=white"
-    />&nbsp
-    <img
-      src="https://img.shields.io/badge/flutter-02569B.svg?&style=flat-square&logo=flutter&logoColor=white"
-    />&nbsp
-<!--     <img
-      src="https://img.shields.io/badge/Java-007396.svg?&style=flat-square&logo=Java&logoColor=white"
-    />&nbsp -->
-  </div>
+#### 안녕하세요 개발자 김예지입니다.
+사용자 경험을 기준으로 판단하고, 흐름을 설계합니다.  
+구현에 앞서 목적을 먼저 정리합니다.
 
-  <h5>Development Tools</h5>
-  <div>
-    <img
-      src="https://img.shields.io/badge/git-F05033.svg?style=flat-square&logo=git&logoColor=white"
-    />&nbsp
-    <img
-      src="https://img.shields.io/badge/github-181717.svg?style=flat-square&logo=github&logoColor=white"
-    />&nbsp
-    <br />
-    <img
-      src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC.svg?&style=flat-square&logo=Visual%20Studio%20Code&logoColor=white"
-    />&nbsp
-    <img
-      src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=flat-square&logo=VisualStudio&logoColor=white"
-    />&nbsp
-    <br />
-    <img
-      src="https://img.shields.io/badge/Android%20Studio-3DDC84.svg?&style=flat-square&logo=Android%20Studio&logoColor=white"
-    />&nbsp
-    <img
-      src="https://img.shields.io/badge/firebase-DD2C00.svg?&style=flat-square&logo=firebase&logoColor=white"
-    />&nbsp
-    <br />
-<!--     <img
-      src="https://img.shields.io/badge/Eclipse%20IDE-2C2255.svg?style=flat-square&logo=Eclipse%20IDE&logoColor=white"
-    />&nbsp -->
-  </div>
-  <br>
-  <h3>📬 Contect</h3>
-  <div>
-    <a href="https://velog.io/@yejistudynote/posts" target="_blank"
-      ><img
-        src="https://img.shields.io/badge/Velog-20c997?style=flat-square&logo=Velog&logoColor=white"
-        alt="Velog"
-    /></a>
-    <a href="mailto:yejiborn424@gmail.com"
-      ><img
-        src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white"
-        alt="yejiborn424@gmail.com"
-    /></a>
-  </div>
+<br/>
+
+### Tech Stack
+![Tech Stack](https://skillicons.dev/icons?i=react,js,ts,nextjs,tailwind)
+
 </div>
