@@ -8,7 +8,7 @@
 
 <br/>
 
-## 🐾 Experiences 
+## Experiences 🐾
 - [렛츠커리어](https://www.letscareer.co.kr/) Front-End Developer, PM (2026.08 ~ 2026.10)
 
 - [렛츠커리어](https://www.letscareer.co.kr/) Front-End Developer (2026.01 ~ 2026.08)
@@ -17,7 +17,7 @@
 
 <br/>
 
-## 🛠 Tech Stack
+## Tech Stack 🛠
 ![Tech Stack](https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind)
 
 ![Tech Stack](https://skillicons.dev/icons?i=nodejs,java,mysql,flutter)
