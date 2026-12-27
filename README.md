@@ -13,7 +13,7 @@
 
 - [렛츠커리어](https://www.letscareer.co.kr/) Front-End Developer (2026.01 ~ 2026.08)
 
-- [LG U+ 유레카 SW 아카데미 2기](https://event.multicampus.com/lguplus) Front-end (2025.01 - 2025.08)
+- [LG U+ 유레카 SW 아카데미 2기](https://event.multicampus.com/lguplus) Front-end 과정 (2025.01 - 2025.08)
 
 <br/>
 
